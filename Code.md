@@ -1,4 +1,3 @@
-Code
 * Each bottom-level folder has exactly one make script that executes all code in the entire folder.
 * All code outputs a log that at a minimum shows date/time and ideally includes some informative logging messages showing what operations were performed.
 * Code used across multiple bottom-level folders is abstracted to a library in /lib and unit tests are written.
